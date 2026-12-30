@@ -2,15 +2,15 @@
 
 **Humaniza textos de ChatGPT, Claude, Gemini y Copilot en español. Gratis y sin registro.**
 
-Le das un texto que suena a robot y te lo devuelve como lo diría una persona, con los mismos datos. Sirve para correos, posts, webs, artículos e informes. Si el texto está soso, también te ayuda a que apetezca leerlo.
+Le das un texto que suena a robot y te lo devuelve como lo diría una persona, con los mismos datos. También te ayuda a escribir correos, posts y webs desde cero.
 
-**¿Usas ChatGPT?** Copia [este archivo](SKILL.md), pégalo en un chat nuevo y pon tu texto debajo. [Aquí están los pasos](#humanizar-un-texto-con-chatgpt).
+**¿Usas ChatGPT?** Son tres pasos y no hay que instalar nada.
 
-**¿Usas la terminal?** Se instala con una línea.
+1. Abre [este prompt](chatgpt.md) y pulsa el icono de copiar del recuadro.
+2. Pégalo en un chat nuevo.
+3. Pega tu texto debajo.
 
-```bash
-npx skills add txom/humanizador
-```
+Sirve igual en Gemini, Copilot y Claude. Si usas Claude Code, Codex o Cursor, [instálalo con una línea](#instalar-el-humanizador).
 
 Lo hace [Tractomula](https://tractomula.com/), donde enseñamos a escribir con IA sin sonar a IA. ¿Dudas? Escribe a [hola@tractomula.com](mailto:hola@tractomula.com).
 
@@ -30,162 +30,112 @@ Lo hace [Tractomula](https://tractomula.com/), donde enseñamos a escribir con I
 
 Dice lo mismo con bastantes menos palabras. El pedido, la fecha, la condición de la aduana, el plazo y el usted siguen ahí.
 
+## ¿Qué necesitas?
+
+Hay cinco skills. Una skill es un archivo con instrucciones que la IA lee antes de hacer un trabajo.
+
+| Quieres | Escribe algo así | Skill |
+|---|---|---|
+| Que un texto no suene a IA | "Humaniza esto" | [humanizador](skills/humanizador/SKILL.md) |
+| Que suene a ti | "Aprende cómo escribo con estos tres correos" | [mi-voz](skills/mi-voz/SKILL.md) |
+| Cobrar una factura, contestar una queja o decir que no | "Escríbele a Carlos, me debe la factura 218" | [correos](skills/correos/SKILL.md) |
+| Un post, una newsletter o un vídeo que enganche | "Haz un post con lo que me pasó ayer" | [historias](skills/historias/SKILL.md) |
+| Vender algo en una web, una ficha o una propuesta | "Revisa la portada de mi web" | [paginas-de-venta](skills/paginas-de-venta/SKILL.md) |
+
+Si no sabes por cuál empezar, usa `humanizador`. Cuando lo hayas probado, dedica cinco minutos a `mi-voz`. Guarda cómo escribes en un archivo y las otras cuatro lo leen, así no tienes que explicárselo cada vez.
+
 ## Por qué usar este humanizador de IA
 
-- **Lo primero es que se entienda.** Frases de una idea, palabras de la calle y lo importante arriba. Si el lector tiene que releer, se va.
-- **Está pensado en español.** El gerundio de adorno ("reflejando nuestro compromiso"), el "me pongo en contacto con usted" o el "a nivel de" no salen en las listas traducidas del inglés.
+- **Lo primero es que se entienda.** Frases de una idea, palabras de la calle y lo importante arriba.
+- **Está pensado en español.** El gerundio de adorno ("reflejando nuestro compromiso") o el "me pongo en contacto con usted" no salen en las listas traducidas del inglés.
 - **No inventa.** Si falta un dato escribe `[FALTA DATO]` y te avisa. Tampoco pide perdón ni promete nada en tu nombre.
-- **Comprueba los datos.** Lleva un revisor que compara tu original con la versión nueva y avisa si se ha perdido una fecha o ha aparecido una cifra.
-- **Respeta tu forma de hablar.** Le pasas dos o tres textos tuyos y copia el tono. Si escribes "ustedes" o "vos", así se queda.
+- **Vigila los datos.** Lleva un [revisor](#comprobar-que-no-se-ha-perdido-ningún-dato) que avisa si se ha perdido una fecha o si un "podría" se ha convertido en una promesa.
 - **Sabe estarse quieto.** Un texto que ya suena a persona vuelve igual. Tampoco te llena un correo de "ojo", "pues" y "o sea" para parecer natural.
-- **También sirve para escribir.** Una [guía aparte](references/escribir.md) explica cómo contar una historia, cómo vender de frente y qué pide cada formato, del correo de cobro al guion de vídeo.
 
-## Cómo humanizar un texto de IA gratis
+¿Quieres aprender a verlo tú? Aquí tienes las [30 señales de que un texto suena a IA](30-senales.md), cada una con su ejemplo.
 
-### Humanizar un texto con ChatGPT
+## Instalar el humanizador
 
-La forma rápida, sin instalar nada.
+### ChatGPT, Gemini y Copilot
 
-1. Abre [SKILL.md](SKILL.md) y copia todo.
-2. Pégalo en un chat nuevo.
-3. Escribe "humaniza esto" y pega tu texto debajo.
+No se instala. [Copia el prompt](chatgpt.md) y pégalo en un chat nuevo. En esa página explico también cómo dejarlo guardado para no pegarlo cada vez.
 
-Si vas a escribir textos nuevos, pega también [escribir.md](references/escribir.md).
+Si tu empresa tiene ChatGPT Business o Enterprise, puede que tengas el apartado Skills. Descarga un ZIP de los de abajo, entra en Plugins, Skills, Add y elige "Upload from your computer".
 
-Para no pegarlo cada vez, mira si tu cuenta tiene el apartado Skills. [Descarga el ZIP](https://github.com/txom/humanizador/archive/refs/heads/main.zip), pulsa añadir y súbelo desde tu ordenador. OpenAI lo explica en su [página de ayuda](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
+### Claude
 
-Si te haces un GPT propio, sube los dos archivos como conocimiento. En el cuadro de instrucciones no caben.
-
-### Humanizar un texto con Gemini, Copilot y otros chats
-
-Igual que en ChatGPT. Copia [SKILL.md](SKILL.md), pégalo en un chat nuevo y pon tu texto debajo.
-
-### Humanizar un texto con Claude
-
-1. [Descarga el ZIP](https://github.com/txom/humanizador/archive/refs/heads/main.zip).
-2. Abre los ajustes, busca el apartado de skills y súbelo.
+1. Descarga el ZIP que necesites.
+   - [humanizador.zip](https://github.com/txom/humanizador/releases/latest/download/humanizador.zip)
+   - [mi-voz.zip](https://github.com/txom/humanizador/releases/latest/download/mi-voz.zip)
+   - [correos.zip](https://github.com/txom/humanizador/releases/latest/download/correos.zip)
+   - [historias.zip](https://github.com/txom/humanizador/releases/latest/download/historias.zip)
+   - [paginas-de-venta.zip](https://github.com/txom/humanizador/releases/latest/download/paginas-de-venta.zip)
+2. En Claude, abre [tus skills](https://claude.ai/customize/skills/yours) y súbelo. Tiene que estar activada la ejecución de código.
 3. Pega un texto y escribe "humaniza esto".
 
-### Claude Code
+El botón verde de GitHub descarga el proyecto entero en otro formato. Usa los ZIP de esta lista.
+
+### Claude Code, Codex, Cursor y Gemini CLI
+
+Con esta línea eliges qué skills quieres y en qué programa.
 
 ```bash
-npx skills add txom/humanizador --global --agent claude-code
+npx skills add txom/humanizador
 ```
 
-Sin Node también se puede.
+Para instalar solo una, di cuál.
 
 ```bash
-git clone https://github.com/txom/humanizador.git ~/.claude/skills/humanizador
+npx skills add txom/humanizador --skill humanizador
 ```
 
-### Codex, Cursor, Gemini CLI y los demás
+Si ya lo tenías instalado, repite la línea para actualizarlo.
 
-```bash
-npx skills add txom/humanizador --global --agent '*'
-```
+## Más cosas que puedes pedirle
 
-## Qué puedes pedirle
-
-| Quieres | Escribe |
-|---|---|
-| Humanizar un texto | "Humaniza esto" y el texto |
-| Que suene a ti | "Humaniza esto con mi voz", dos o tres textos tuyos y el borrador |
-| Ver qué ha cambiado | "Humaniza esto y enséñame los cambios" |
-| Que enganche | "Está soso, haz que enganche". Te preguntará lo que solo sabes tú |
-| Un texto nuevo | "Escríbeme un correo para..." y lo que haya que contar |
-| Solo una opinión | "Revisa este texto sin tocarlo" |
-| Corregir un archivo | "Humaniza la prosa de `borrador.md`" |
+- "Humaniza esto y enséñame los cambios."
+- "Revisa este texto sin tocarlo."
+- "Está soso, haz que enganche." Te preguntará lo que solo sabes tú.
+- "Carlos sigue sin contestar al presupuesto. Escríbele otra vez."
+- "Dame cuatro ganchos distintos para esta historia."
+- "Convierte este post en un guion de vídeo."
+- "Humaniza la prosa de `borrador.md`."
 
 Lee siempre el resultado antes de mandarlo. Es tu nombre el que va debajo.
 
 ## Cómo escribe textos que enganchan
 
-Si le pides un post, una newsletter o un guion, sigue este orden.
+La skill [historias](skills/historias/SKILL.md) empieza por el gancho, que es la primera frase. Hace una de estas cuatro cosas.
 
-1. **Gancho.** La primera frase, que hace una de estas cuatro cosas.
-   - Morbo. "Tengo el coche hecho un asco y una cita en 15 minutos."
-   - Identificación. "No sé cómo decirle esto a mi jefe."
-   - Información interesante. Un dato real que afecta a casi cualquiera, con su fuente.
-   - Resultado con hueco. "80.000 seguidores. Gracias a copiar a otro."
-2. **Contexto breve.** Una o dos frases.
-3. **Problema.** Qué quiere el protagonista y qué se lo impide.
-4. **Primera acción.** La que haría casi todo el mundo. Falla.
-5. **Segunda acción.** Sube la tensión.
-6. **Decisión distinta.** Lo que casi nadie hace.
-7. **Desenlace.** Resuelve lo que prometió el gancho.
-8. **Aprendizaje, si lo hay.** Una frase llana.
-9. **Cierre, si hace falta.** Quién eres y en qué ayudas, una petición o una broma.
+| Gancho | Ejemplo |
+|---|---|
+| Morbo | "Tengo el coche hecho un asco y una cita en 15 minutos." |
+| Identificación | "No sé cómo decirle esto a mi jefe." |
+| Información interesante | Un dato real que afecta a casi cualquiera, con su fuente |
+| Resultado con hueco | "80.000 seguidores. Gracias a copiar a otro." |
 
-La historia la pones tú. Si falta una parte, te la pregunta.
-
-## Cómo saber si un texto suena a IA, 30 señales
-
-Los primeros son los que más delatan. La explicación, los ejemplos y las excepciones están en [SKILL.md](SKILL.md).
-
-| | Patrón | Suena así |
-|---|---|---|
-| 1 | El contraste de mentira | "No es un taller, es una experiencia" |
-| 2 | La moraleja | "Y eso lo cambia todo" |
-| 3 | El redoble de tambor | "¿El resultado?" "Lo que nadie te cuenta" |
-| 4 | Frases sueltas para dar drama | "Sola. Sin ahorros. Sin plan B" |
-| 5 | Pregunta que se contesta sola | "¿Por qué ocurre? Porque..." |
-| 6 | Adivinar al lector | "Seguro que te ha pasado" |
-| 7 | Sinceridad anunciada | "Voy a ser honesto contigo" |
-| 8 | La anécdota de plantilla | "Ayer un cliente me dejó sin palabras" |
-| 9 | Ponerle nombre a todo | "Yo lo llamo el efecto espejo" |
-| 10 | Arranque de redacción escolar | "En el mundo actual" |
-| 11 | Gerundio de adorno | "Reflejando nuestro compromiso" |
-| 12 | Importancia inflada | "Marca un antes y un después" |
-| 13 | Lengua de folleto | "Soluciones integrales a tu medida" |
-| 14 | Tríos porque sí | "Claro, cercano y eficaz" |
-| 15 | Autoridad sin nombre | "Los expertos coinciden" |
-| 16 | Dudas apiladas | "Podría potencialmente" |
-| 17 | No mojarse | "Todo depende de cada caso" |
-| 18 | Decir lo mismo dos veces | "En definitiva" |
-| 19 | Conectores de manual | "Cabe destacar que" |
-| 20 | Vocabulario inflado | "Llevar a cabo la implementación" |
-| 21 | Inglés disfrazado | "Al final del día" "En base a" |
-| 22 | Énfasis de sobra | "Realmente" "Sin duda" |
-| 23 | Sinónimos en rueda | "La empresa, la compañía, la firma" |
-| 24 | Nadie ha sido | "Se ha producido un error" |
-| 25 | Rayas, dos puntos y punto y coma | Uno en cada frase |
-| 26 | Negritas, emojis y listas de decoración | Un cohete en cada título |
-| 27 | Todo del mismo tamaño | Párrafos gemelos |
-| 28 | Lo que dijo el asistente | "¡Claro! Aquí tienes" |
-| 29 | Cortesía en conserva | "Quedo a su entera disposición" |
-| 30 | El disfraz de persona | "Ojo, que esto mola, eh" |
-
-### Palabras que la IA repite mucho en español
-
-Hastewire comparó 300 artículos escritos con IA y 300 páginas humanas sobre los mismos temas.
-
-| Aparece en | Artículos de IA | Páginas humanas |
-|---|---|---|
-| "No solo" | 55 % | 9 % |
-| "Clave", "fundamental" o "esencial" | 71 % | 7 % |
-| "En resumen", "en conclusión" o "en definitiva" | 38 % | 1 % |
-
-El [estudio](https://hastewire.com/es/research/words-that-give-ai-away) es de una empresa que vende un detector, así que léelo con esa cautela. Una palabra suelta no prueba quién escribió un texto.
+Después cuenta qué quiere el protagonista, qué intenta y le sale mal, qué hace distinto y cómo acaba. Los hechos los pones tú. Si falta una parte, te la pregunta.
 
 ## Comprobar que no se ha perdido ningún dato
 
-Es un solo archivo de Python y no hay que instalar nada más.
+Si tienes Python, este revisor compara tu original con la versión nueva. No hay que instalar nada más.
 
 ```bash
-python3 scripts/revisar.py nuevo.txt --compara original.txt
+python3 skills/humanizador/scripts/revisar.py nuevo.txt --compara original.txt
 ```
 
 Con una versión que se ha comido el plazo y el número de pedido, contesta esto.
 
 ```text
-FALTA  cifras  |  12:00
+FALTA  cifras  |  12
 FALTA  cifras  |  13
 FALTA  cifras  |  4471
+MIRA   duda  |  el original dice «estimado» y la versión nueva lo dice menos veces
 
-0 fuertes, 0 débiles, 3 datos que no cuadran
+0 fuertes, 0 débiles, 3 datos que no cuadran, 1 matices por mirar
 ```
 
-Encuentra fórmulas y datos cambiados. No sabe quién escribió un texto ni si está bien escrito.
+Sabe que "1.250,00 €" y "1250 €" son lo mismo. También que "15 de marzo" es "15/3". No sabe quién escribió un texto ni si está bien escrito.
 
 ## Preguntas frecuentes sobre humanizar textos de IA
 
@@ -195,11 +145,11 @@ Una herramienta que coge un texto escrito con IA y le quita lo que suena a máqu
 
 ### ¿Hay un prompt para humanizar texto?
 
-Sí, es este mismo archivo. Copia [SKILL.md](SKILL.md), pégalo en tu chat y pon tu texto debajo. Es más largo que un prompt normal porque lleva las 30 señales con su antes y su después.
+Sí, [es este](chatgpt.md). La skill completa hace lo mismo con más ejemplos y más excepciones.
 
 ### ¿Sirve para pasar un detector de IA?
 
-No está hecho para eso y no lo promete. Los detectores fallan en los dos sentidos y cambian cada poco. Esta skill busca que el texto se entienda y suene a quien lo manda. Si tienes que entregar un trabajo en clase, sigue las normas de tu centro sobre el uso de IA.
+No está hecho para eso y no lo promete. Los detectores fallan en los dos sentidos y cambian cada poco. Este humanizador busca que el texto se entienda y suene a quien lo manda. Si tienes que entregar un trabajo en clase, sigue las normas de tu centro sobre el uso de IA.
 
 ### ¿Es gratis este humanizador?
 
@@ -215,15 +165,17 @@ Sí. Respeta el país de quien escribe y no cambia "ustedes", "vos" ni el vocabu
 
 ### ¿A dónde va mi texto?
 
-A la IA que estés usando y a nadie más. La skill es un archivo de texto y el revisor corre en tu ordenador.
+A la IA que estés usando y a nadie más. Las skills son archivos de texto y el revisor corre en tu ordenador.
 
 ### ¿Hay un humanizador de IA online?
 
-Sí. El [humanizador de IA de Tractomula](https://tractomula.com/humanizador-de-ia/) funciona en el navegador. Quita lo mecánico sin instalar nada ni registrarte. Para reescribir frases enteras va mejor la skill.
+Sí. El [humanizador de IA de Tractomula](https://tractomula.com/humanizador-de-ia/) funciona en el navegador. Quita lo mecánico sin instalar nada ni registrarte. Para reescribir frases enteras va mejor el prompt o la skill.
 
-## Ayuda a mejorar el humanizador
+## Ayuda a mejorarlo
 
 ¿Ha dejado una frase que canta a IA, o ha tocado una que estaba bien? [Abre un issue](https://github.com/txom/humanizador/issues) con el antes y el después. Quita antes los nombres y los datos privados. Si prefieres no hacerlo en público, escribe a [hola@tractomula.com](mailto:hola@tractomula.com).
+
+Si cambias una skill, pasa antes estas [pruebas](pruebas.md).
 
 ## Quién lo hace
 
