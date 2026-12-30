@@ -1,18 +1,20 @@
-# Humanizador de textos de ChatGPT y otras IA en español
+# Humanizador de IA
 
-Tu texto deja de sonar a ChatGPT y los datos se quedan como estaban. Si además está soso, te ayuda a que apetezca leerlo. Gratis. Funciona en ChatGPT, Gemini, Copilot, Claude y cualquier IA que acepte instrucciones.
+**Humaniza textos de ChatGPT, Claude, Gemini y Copilot en español. Gratis y sin registro.**
 
-**¿Usas ChatGPT?** Copia [este archivo](SKILL.md), pégalo en un chat nuevo y pon tu texto debajo. [Aquí están los pasos](#chatgpt).
+Le das un texto que suena a robot y te lo devuelve como lo diría una persona, con los mismos datos. Sirve para correos, posts, webs, artículos e informes. Si el texto está soso, también te ayuda a que apetezca leerlo.
+
+**¿Usas ChatGPT?** Copia [este archivo](SKILL.md), pégalo en un chat nuevo y pon tu texto debajo. [Aquí están los pasos](#humanizar-un-texto-con-chatgpt).
 
 **¿Usas la terminal?** Se instala con una línea.
 
 ```bash
-npx skills add txom/humanizador
+npx skills add txom/humanizador-de-ia
 ```
 
 Lo hace [Tractomula](https://tractomula.com/), donde enseñamos a escribir con IA sin sonar a IA. ¿Dudas? Escribe a [hola@tractomula.com](mailto:hola@tractomula.com).
 
-## Qué hace
+## Ejemplo de un texto de IA humanizado
 
 **Antes**
 
@@ -28,7 +30,7 @@ Lo hace [Tractomula](https://tractomula.com/), donde enseñamos a escribir con I
 
 Dice lo mismo con bastantes menos palabras. El pedido, la fecha, la condición de la aduana, el plazo y el usted siguen ahí.
 
-## Por qué otro humanizador
+## Por qué usar este humanizador de IA
 
 - **Lo primero es que se entienda.** Frases de una idea, palabras de la calle y lo importante arriba. Si el lector tiene que releer, se va.
 - **Está pensado en español.** El gerundio de adorno ("reflejando nuestro compromiso"), el "me pongo en contacto con usted" o el "a nivel de" no salen en las listas traducidas del inglés.
@@ -38,9 +40,9 @@ Dice lo mismo con bastantes menos palabras. El pedido, la fecha, la condición d
 - **Sabe estarse quieto.** Un texto que ya suena a persona vuelve igual. Tampoco te llena un correo de "ojo", "pues" y "o sea" para parecer natural.
 - **También sirve para escribir.** Una [guía aparte](references/escribir.md) explica cómo contar una historia, cómo vender de frente y qué pide cada formato, del correo de cobro al guion de vídeo.
 
-## Instalar el humanizador
+## Cómo humanizar un texto de IA gratis
 
-### ChatGPT
+### Humanizar un texto con ChatGPT
 
 La forma rápida, sin instalar nada.
 
@@ -50,39 +52,39 @@ La forma rápida, sin instalar nada.
 
 Si vas a escribir textos nuevos, pega también [escribir.md](references/escribir.md).
 
-Para no pegarlo cada vez, mira si tu cuenta tiene el apartado Skills. [Descarga el ZIP](https://github.com/txom/humanizador/archive/refs/heads/main.zip), pulsa añadir y súbelo desde tu ordenador. OpenAI lo explica en su [página de ayuda](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
+Para no pegarlo cada vez, mira si tu cuenta tiene el apartado Skills. [Descarga el ZIP](https://github.com/txom/humanizador-de-ia/archive/refs/heads/main.zip), pulsa añadir y súbelo desde tu ordenador. OpenAI lo explica en su [página de ayuda](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
 
 Si te haces un GPT propio, sube los dos archivos como conocimiento. En el cuadro de instrucciones no caben.
 
-### Gemini, Copilot y otros chats
+### Humanizar un texto con Gemini, Copilot y otros chats
 
 Igual que en ChatGPT. Copia [SKILL.md](SKILL.md), pégalo en un chat nuevo y pon tu texto debajo.
 
-### Claude, en la web o en el ordenador
+### Humanizar un texto con Claude
 
-1. [Descarga el ZIP](https://github.com/txom/humanizador/archive/refs/heads/main.zip).
+1. [Descarga el ZIP](https://github.com/txom/humanizador-de-ia/archive/refs/heads/main.zip).
 2. Abre los ajustes, busca el apartado de skills y súbelo.
 3. Pega un texto y escribe "humaniza esto".
 
 ### Claude Code
 
 ```bash
-npx skills add txom/humanizador --global --agent claude-code
+npx skills add txom/humanizador-de-ia --global --agent claude-code
 ```
 
 Sin Node también se puede.
 
 ```bash
-git clone https://github.com/txom/humanizador.git ~/.claude/skills/humanizador
+git clone https://github.com/txom/humanizador-de-ia.git ~/.claude/skills/humanizador
 ```
 
 ### Codex, Cursor, Gemini CLI y los demás
 
 ```bash
-npx skills add txom/humanizador --global --agent '*'
+npx skills add txom/humanizador-de-ia --global --agent '*'
 ```
 
-## Cómo se usa
+## Qué puedes pedirle
 
 | Quieres | Escribe |
 |---|---|
@@ -96,7 +98,7 @@ npx skills add txom/humanizador --global --agent '*'
 
 Lee siempre el resultado antes de mandarlo. Es tu nombre el que va debajo.
 
-## Cómo cuenta historias
+## Cómo escribe textos que enganchan
 
 Si le pides un post, una newsletter o un guion, sigue este orden.
 
@@ -116,7 +118,7 @@ Si le pides un post, una newsletter o un guion, sigue este orden.
 
 La historia la pones tú. Si falta una parte, te la pregunta.
 
-## Los 30 patrones que busca
+## Cómo saber si un texto suena a IA, 30 señales
 
 Los primeros son los que más delatan. La explicación, los ejemplos y las excepciones están en [SKILL.md](SKILL.md).
 
@@ -153,7 +155,7 @@ Los primeros son los que más delatan. La explicación, los ejemplos y las excep
 | 29 | Cortesía en conserva | "Quedo a su entera disposición" |
 | 30 | El disfraz de persona | "Ojo, que esto mola, eh" |
 
-### Algunos sí están medidos en español
+### Palabras que la IA repite mucho en español
 
 Hastewire comparó 300 artículos escritos con IA y 300 páginas humanas sobre los mismos temas.
 
@@ -165,7 +167,7 @@ Hastewire comparó 300 artículos escritos con IA y 300 páginas humanas sobre l
 
 El [estudio](https://hastewire.com/es/research/words-that-give-ai-away) es de una empresa que vende un detector, así que léelo con esa cautela. Una palabra suelta no prueba quién escribió un texto.
 
-## El revisor
+## Comprobar que no se ha perdido ningún dato
 
 Es un solo archivo de Python y no hay que instalar nada más.
 
@@ -185,13 +187,21 @@ FALTA  cifras  |  4471
 
 Encuentra fórmulas y datos cambiados. No sabe quién escribió un texto ni si está bien escrito.
 
-## Preguntas frecuentes
+## Preguntas frecuentes sobre humanizar textos de IA
+
+### ¿Qué es un humanizador de IA?
+
+Una herramienta que coge un texto escrito con IA y le quita lo que suena a máquina. Este te lo devuelve en un español normal, sin cambiar los datos.
+
+### ¿Hay un prompt para humanizar texto?
+
+Sí, es este mismo archivo. Copia [SKILL.md](SKILL.md), pégalo en tu chat y pon tu texto debajo. Es más largo que un prompt normal porque lleva las 30 señales con su antes y su después.
 
 ### ¿Sirve para pasar un detector de IA?
 
 No está hecho para eso y no lo promete. Los detectores fallan en los dos sentidos y cambian cada poco. Esta skill busca que el texto se entienda y suene a quien lo manda. Si tienes que entregar un trabajo en clase, sigue las normas de tu centro sobre el uso de IA.
 
-### ¿Es gratis?
+### ¿Es gratis este humanizador?
 
 Sí. Tiene licencia MIT, así que puedes usarlo, cambiarlo y meterlo en tu trabajo. Solo necesitas la IA que ya tengas.
 
@@ -207,13 +217,13 @@ Sí. Respeta el país de quien escribe y no cambia "ustedes", "vos" ni el vocabu
 
 A la IA que estés usando y a nadie más. La skill es un archivo de texto y el revisor corre en tu ordenador.
 
-### ¿Hay una versión para usar en el navegador?
+### ¿Hay un humanizador de IA online?
 
-Hay un [humanizador de IA online](https://tractomula.com/humanizador-de-ia/) que quita lo mecánico sin instalar nada ni registrarte. Para reescribir frases enteras va mejor la skill.
+Sí. El [humanizador de IA de Tractomula](https://tractomula.com/humanizador-de-ia/) funciona en el navegador. Quita lo mecánico sin instalar nada ni registrarte. Para reescribir frases enteras va mejor la skill.
 
-## Ayuda a mejorarlo
+## Ayuda a mejorar el humanizador
 
-¿Ha dejado una frase que canta a IA, o ha tocado una que estaba bien? [Abre un issue](https://github.com/txom/humanizador/issues) con el antes y el después. Quita antes los nombres y los datos privados. Si prefieres no hacerlo en público, escribe a [hola@tractomula.com](mailto:hola@tractomula.com).
+¿Ha dejado una frase que canta a IA, o ha tocado una que estaba bien? [Abre un issue](https://github.com/txom/humanizador-de-ia/issues) con el antes y el después. Quita antes los nombres y los datos privados. Si prefieres no hacerlo en público, escribe a [hola@tractomula.com](mailto:hola@tractomula.com).
 
 ## Quién lo hace
 
